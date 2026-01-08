@@ -1,0 +1,93 @@
+.dashboard-container {
+  padding: 20px;
+}
+
+.language-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.language-grid {
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.language-card {
+  width: 316px;
+  height: 170px;
+  background-color: #212529;
+  border-radius: 8px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease, background 0.3s ease;
+  cursor: pointer;
+}
+
+.language-card:hover {
+  transform: translateY(5px);
+  transform: scale(1.04);
+  background: #9c0327;
+}
+
+.lang-icon {
+  width: 40px;
+  height: 40px;
+  margin-bottom: 10px;
+  object-fit: contain;
+}
+
+.lang-text {
+  text-align: center;
+}
+
+.lang-name {
+  font-size: 32px;
+  margin: 0;
+}
+
+.lang-sub {
+  font-size: 16px;
+  color: #ccc;
+  margin: 0;
+}
+
+/* ===== Responsive: iPad Pro (<=1024px) ===== */
+@media (max-width: 1024px) {
+  .language-card {
+    width: calc(50% - 30px);
+  }
+  .language-grid {
+    gap: 24px;
+  }
+  .lang-name {
+    font-size: 28px;
+  }
+  .lang-sub {
+    font-size: 14px;
+  }
+}
+
+/* ===== Responsive: iPhone 16 Pro Max (<=430px) ===== */
+@media (max-width: 440px) {
+  .language-card {
+    width: 100%;
+    height: 150px;
+  }
+  .language-grid {
+    gap: 16px;
+    margin-top: 12px;
+  }
+  .lang-name {
+    font-size: 22px;
+  }
+  .lang-sub {
+    font-size: 13px;
+  }
+  .dashboard-container {
+    padding: 12px;
+  }
+}

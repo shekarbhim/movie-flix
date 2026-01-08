@@ -1,0 +1,33 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Roboto", sans-serif;
+}
+
+html,
+body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+:root {
+  --navbar-height: 100px;
+  --footer-height: 100px;
+}
+
+@media (max-width: 1024px) {
+  :root {
+    --navbar-height: 80px;
+    --footer-height: 80px;
+  }
+}
+
+@media (max-width: 440px) {
+  :root {
+    --navbar-height: 64px;
+    --footer-height: 64px;
+  }
+}

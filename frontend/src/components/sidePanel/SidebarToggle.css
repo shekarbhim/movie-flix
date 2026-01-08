@@ -1,0 +1,31 @@
+.toggle-btn {
+  background-color: #0f1724;
+  border: 1px solid rgba(255, 255, 255, 0.468);
+  color: #ffffff;
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 28px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.toggle-btn:hover {
+  background: #9c0327;
+  border: none;
+}
+
+@media (max-width: 1024px) {
+  .toggle-btn {
+    display: none;
+  }
+}
+
+@media (max-width: 440px) {
+  .toggle-btn {
+    display: none !important;
+  }
+}

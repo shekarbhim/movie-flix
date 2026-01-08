@@ -1,0 +1,419 @@
+/* 1rem = 16px */
+
+body {
+  font-family: "Roboto";
+}
+
+/* Background setup */
+.main-container {
+  height: 100vh;
+  width: 100vw;
+  background: center / cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  background-color: #eaeaea;
+}
+
+/* Overlay */
+.main-container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(255, 255, 255, 0.7);
+  z-index: 1;
+}
+
+/* Login Container */
+.login-container {
+  width: 36.25rem;
+  height: 42.5rem;
+  background-color: #181818;
+  border-radius: 1.875rem;
+  position: relative;
+  z-index: 2;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: fadeIn 0.6s ease;
+}
+
+/* Smooth fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Form layout */
+.login-container form {
+  width: 25.875rem;
+  height: 30.438rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.login-container h2 {
+  color: #ffffff;
+  font-weight: 500;
+  text-align: center;
+  font-size: 1.56rem;
+  margin-bottom: 2.438rem;
+}
+
+/* Label + Input fields*/
+.input-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.input-row + .input-row {
+  margin-top: 1.875rem;
+}
+
+.input-row label {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.input-row input {
+  width: 19.5rem;
+  height: 2.875rem;
+  border: none;
+  background-color: #ffffff;
+  color: black;
+  padding: 0 1.375rem;
+  line-height: 2.875rem;
+  border-radius: 0.625rem;
+  font-size: 0.875rem;
+  outline: none;
+}
+
+.input-row input::placeholder {
+  color: #6c6c6c;
+  font-size: 0.8125rem;
+  font-weight: 400;
+}
+
+/* Live Validation Error text */
+.error-text {
+  color: #ff4d4d;
+  font-size: 0.75rem;
+  margin-top: 0.3rem;
+  margin-right: 0.3rem;
+  display: block;
+  text-align: right;
+  font-weight: 400;
+  animation: fadeError 0.3s ease-in-out;
+}
+
+/* Subtle fade-in for errors */
+@keyframes fadeError {
+  from {
+    opacity: 0;
+    transform: translateY(-3px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Options (show password + forgot link) */
+.options {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 1.25rem;
+  margin: 0.625rem 0 2.438rem;
+}
+
+.show-password-container {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  cursor: pointer;
+}
+
+input[type="checkbox"] {
+  width: 0.875rem;
+  height: 0.875rem;
+}
+
+.show-password {
+  font-size: 0.75rem;
+  font-weight: 400;
+  color: #ffffff;
+}
+
+.forgot-link {
+  font-family: "Inter";
+  color: #009c4d;
+  font-weight: 600;
+  font-size: 0.875rem;
+  text-decoration: none;
+}
+
+.forgot-link:hover {
+  text-decoration: underline;
+}
+
+/* Sign In Button*/
+.login-btn {
+  width: 12.563rem;
+  height: 2.313rem;
+  background-color: #f51717;
+  border: none;
+  border-radius: 0.5rem;
+  margin: 0 auto;
+  color: #fff;
+  font-weight: 500;
+  font-size: 1.25rem;
+  transition: background-color 0.3s linear;
+}
+
+.login-btn:hover {
+  background-color: #8d1010;
+  cursor: pointer;
+}
+
+/* Keep Me Signed In */
+.keep-login {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.625rem;
+  margin-top: 7.313rem;
+  font-size: 0.75rem;
+  color: #ffffff;
+  font-weight: 400;
+}
+
+/* Register Text */
+.register {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.875rem;
+}
+
+.register p {
+  color: #ffffff;
+  font-size: 0.625rem;
+  font-weight: 400;
+  margin: 0;
+}
+
+.register .register-link {
+  color: #00aaff;
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-decoration: underline;
+}
+
+.register .register-link:hover {
+  text-decoration: none;
+  color: #00ccff;
+  cursor: pointer;
+}
+
+/* Media Queries - iPad Pro (1024px - 1366px) */
+@media screen and (min-width: 1024px) and (max-width: 1366px) {
+  .main-container {
+    background-size: 100% auto;
+    background-repeat: repeat-y;
+    background-position: center top;
+  }
+
+  .login-container {
+    width: 30.149rem;
+    height: 35.347rem;
+    border-radius: 1.559rem;
+  }
+
+  .login-container form {
+    width: 21.564rem;
+    height: 25.337rem;
+  }
+
+  .login-container h2 {
+    font-size: 1.299rem;
+    margin-bottom: 2.035rem;
+  }
+
+  .input-row + .input-row {
+    margin-top: 1.456rem;
+  }
+
+  .input-row label {
+    font-size: 0.832rem;
+  }
+
+  .input-row input {
+    width: 16.218rem;
+    height: 2.391rem;
+    padding: 0 1.144rem;
+    line-height: 2.391rem;
+    border-radius: 0.52rem;
+    font-size: 0.676rem;
+  }
+
+  .input-row input::placeholder {
+    font-size: 0.676rem;
+  }
+
+  .options {
+    gap: 1.018rem;
+    margin: 0.52rem 0 2.067rem;
+  }
+
+  .show-password-container {
+    gap: 0.52rem;
+  }
+
+  input[type="checkbox"] {
+    width: 0.728rem;
+    height: 0.728rem;
+  }
+
+  .show-password {
+    font-size: 0.624rem;
+  }
+
+  .forgot-link {
+    font-size: 0.728rem;
+  }
+
+  .login-btn {
+    width: 10.448rem;
+    height: 1.923rem;
+    border-radius: 0.416rem;
+    font-size: 1.039rem;
+  }
+
+  .keep-login {
+    gap: 0.52rem;
+    margin-top: 6.082rem;
+    font-size: 0.624rem;
+  }
+
+  .register {
+    gap: 0.218rem;
+    margin-top: 0.706rem;
+  }
+
+  .register p {
+    font-size: 0.52rem;
+  }
+
+  .register .register-link {
+    font-size: 0.624rem;
+  }
+}
+
+/* Media Queries - iPhone 16 Pro Max (440px - 956px) */
+@media screen and (min-width: 440px) and (max-width: 956px) {
+  .main-container {
+    background-size: 100% auto;
+    background-repeat: repeat-y;
+    background-position: center top;
+    min-height: 100vh;
+  }
+
+  .login-container {
+    width: 18.818rem;
+    height: 22.063rem;
+    border-radius: 0.973rem;
+  }
+
+  .login-container form {
+    width: 13.449rem;
+    height: 15.784rem;
+  }
+
+  .login-container h2 {
+    font-size: 0.811rem;
+    margin-bottom: 1.269rem;
+  }
+
+  .input-row + .input-row {
+    margin-top: 0.909rem;
+  }
+
+  .input-row label {
+    font-size: 0.519rem;
+  }
+
+  .input-row input {
+    width: 10.123rem;
+    height: 1.493rem;
+    padding: 0 0.714rem;
+    line-height: 1.493rem;
+    border-radius: 0.324rem;
+    font-size: 0.422rem;
+  }
+
+  .input-row input::placeholder {
+    font-size: 0.422rem;
+  }
+
+  .options {
+    gap: 0.649rem;
+    margin: 0.324rem 0 1.289rem;
+  }
+
+  .show-password-container {
+    gap: 0.324rem;
+  }
+
+  input[type="checkbox"] {
+    width: 0.454rem;
+    height: 0.454rem;
+  }
+
+  .show-password {
+    font-size: 0.389rem;
+  }
+
+  .forgot-link {
+    font-size: 0.454rem;
+  }
+
+  .login-btn {
+    width: 6.521rem;
+    height: 1.201rem;
+    border-radius: 0.259rem;
+    font-size: 0.649rem;
+  }
+
+  .keep-login {
+    gap: 0.324rem;
+    margin-top: 3.796rem;
+    font-size: 0.389rem;
+  }
+
+  .register {
+    gap: 0.139rem;
+    margin-top: 0.454rem;
+  }
+
+  .register p {
+    font-size: 0.324rem;
+  }
+
+  .register .register-link {
+    font-size: 0.389rem;
+  }
+}

@@ -1,0 +1,93 @@
+.navbar-container {
+  width: 100%;
+  height: var(--navbar-height);
+  background-color: #16213d;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  border: none;
+  box-shadow: none;
+}
+
+.brand-name h4 {
+  color: #d4344a;
+  font-weight: 700;
+  margin-left: 84px;
+  margin-top: 0;
+  margin-bottom: 0;
+  font-size: 42px;
+}
+
+.user-section {
+  gap: 26px;
+  margin-right: 100px;
+}
+
+.avatar-circle {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  background-color: #ef4444;
+  color: #ffffff;
+  font-size: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+}
+
+.avatar-image {
+  width: 60px; /* same size as circle */
+  height: 60px;
+  border-radius: 50%; /* make it round */
+  object-fit: cover; /* crop perfectly instead of stretching */
+  flex-shrink: 0;
+  border: 2px solid white; /* optional: clean border outline */
+}
+.avatar-image:hover {
+  transform: scale(1.05);
+  transition: 0.2s ease-in-out;
+}
+
+/* ===== Responsive: iPad Pro (<=1024px) ===== */
+@media (max-width: 1024px) {
+  .navbar-container {
+    height: 80px;
+  }
+  .brand-name h4 {
+    margin-left: 20px;
+    font-size: 32px;
+  }
+  .user-section {
+    margin-right: 20px;
+    gap: 12px;
+  }
+  .avatar-circle,
+  .avatar-image {
+    width: 48px;
+    height: 48px;
+    font-size: 20px;
+  }
+}
+
+/* ===== Responsive: iPhone 16 Pro Max (<=440px) ===== */
+@media (max-width: 440px) {
+  .navbar-container {
+    height: 64px;
+  }
+  .brand-name h4 {
+    margin-left: 12px;
+    font-size: 20px;
+  }
+  .user-section {
+    margin-right: 12px;
+    gap: 8px;
+  }
+  .avatar-circle,
+  .avatar-image {
+    width: 40px;
+    height: 40px;
+    font-size: 18px;
+  }
+}

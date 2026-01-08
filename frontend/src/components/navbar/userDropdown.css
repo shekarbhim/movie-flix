@@ -1,0 +1,56 @@
+.user-dropdown-container {
+  position: relative;
+  width: 290px;
+}
+
+/* Header Box */
+.user-dropdown-header {
+  width: 100%;
+  height: 50px;
+  background: #ffffff;
+  border-radius: 6px;
+  padding: 0 38px 0 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+
+  font-size: 22px;
+  font-family: "Inter";
+  font-weight: 500;
+}
+
+.arrow {
+  width: 20px;
+  transition: 0.3s ease;
+}
+
+.rotate {
+  transform: rotate(180deg);
+}
+
+/* Dropdown Box */
+.user-dropdown-menu {
+  position: absolute;
+  top: calc(50px + 40px);
+  left: 0;
+  width: 100%;
+  overflow: hidden;
+  z-index: 1000;
+}
+
+/* Menu Items */
+.menu-item {
+  font-size: 30px;
+  font-family: "Inter";
+  height: 70px;
+  padding-left: 20px;
+  line-height: 70px;
+  font-weight: 500;
+  cursor: pointer;
+  background-color: #ffffff;
+}
+.menu-item:hover {
+  background: #9c0327;
+  color: #ffffff;
+}

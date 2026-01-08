@@ -1,0 +1,99 @@
+/* Container */
+.activity-dropdown-container {
+  position: relative;
+}
+
+/* Arrow Icon */
+.down-arrow {
+  position: absolute;
+  right: 10px;
+  width: 12px;
+  height: 6px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.rotate-180 {
+  transform: rotate(180deg);
+}
+
+/* Dropdown Box */
+.activity-dropdown-menu {
+  position: absolute;
+  top: 85px;
+  right: 0;
+  width: 310px;
+  background: #ffffff;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Row for icon + text */
+.dropdown-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  height: 70px;
+  padding-left: 20px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+/* Hover applies to BOTH icon + text */
+.dropdown-row:hover {
+  background: #9c0327;
+  color: #ffffff;
+}
+
+/* Text */
+.dropdown-item {
+  font-size: 28px;
+  font-family: "Inter", sans-serif;
+  line-height: 70px;
+}
+
+/* Icon */
+.subscription-icon {
+  width: 30px;
+  height: 30px;
+}
+
+/* When sidebar collapsed hide */
+.sidepanel.collapsed .activity-dropdown-container {
+  display: none;
+}
+
+/* MEDIA QUERIES */
+@media (max-width: 1024px) {
+  .activity-dropdown-menu {
+    width: 220px;
+    top: 70px;
+  }
+
+  .dropdown-item {
+    font-size: 22px;
+  }
+
+  .subscription-icon {
+    width: 26px;
+    height: 26px;
+  }
+}
+
+@media (max-width: 430px) {
+  .activity-dropdown-menu {
+    width: 180px;
+    top: 60px;
+  }
+
+  .dropdown-item {
+    font-size: 18px;
+  }
+
+  .subscription-icon {
+    width: 22px;
+    height: 22px;
+  }
+}

@@ -1,0 +1,15 @@
+.movies-container {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  overflow: visible;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.title-category {
+  font-size: 44px;
+  font-weight: 600;
+  margin: 20px;
+  font-family: "Mukta Mahee";
+}

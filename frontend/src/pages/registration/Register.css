@@ -1,0 +1,297 @@
+/* 1rem = 16px */
+body {
+  font-family: "Roboto";
+}
+/* Background setup */
+.main-container {
+  height: 100vh;
+  width: 100vw;
+  background: center / cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Overlay */
+.main-container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(255, 255, 255, 0.7);
+  z-index: 1;
+}
+
+/* Register Container */
+.register-container {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Form Block */
+.form-block {
+  width: 540px;
+  height: 677px;
+  background-color: #181818;
+  border-radius: 30px;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Form layout */
+.form-block form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px;
+}
+
+/* Profile Upload */
+.profile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.profile .image-block {
+  width: 100px;
+  height: 100px;
+  background-color: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+.camera-icon {
+  width: 40px;
+  height: 40px;
+}
+.profile .file-upload-loc {
+  width: 160px;
+  height: 40px;
+  background-color: #ffffff;
+  color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.profile .file-upload-loc label {
+  color: #000000;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+/* Input Fields */
+#field {
+  width: 100%;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  margin-top: 20px;
+}
+#field label {
+  color: #ffffff;
+  width: 141px;
+  font-size: 16px;
+  font-weight: 500;
+  display: flex;
+  justify-content: space-between;
+}
+#field input {
+  width: 312px;
+  height: 46px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  padding-left: 15px;
+}
+#field input::placeholder {
+  font-weight: 400;
+  font-size: 13px;
+  color: #6c6c6c;
+}
+
+/* Register Button */
+#sign-btn {
+  width: 201px;
+  height: 37px;
+  background-color: #f51717;
+  border-radius: 8px;
+  border: none;
+  font-size: 20px;
+  font-weight: 500;
+  color: #ffffff;
+  margin-top: 25px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+#sign-btn:hover {
+  background-color: #8d1010;
+}
+
+#sign_in {
+  text-align: center;
+  margin-top: 10px;
+}
+#sign_in a {
+  color: #00aaff;
+  text-decoration: underline;
+}
+
+/* Validation Styles */
+.error {
+  position: absolute;
+  margin: 0;
+  padding: 0;
+  font-size: 14px;
+  color: red;
+}
+input.error-border {
+  border: 1.5px solid red !important;
+}
+input.focus-border {
+  border: 1.5px solid black !important;
+}
+.camera-icon {
+  opacity: 0.8;
+  transition: opacity 0.3s ease;
+}
+.camera-icon:hover {
+  opacity: 1;
+}
+
+/* Media Queries - iPad Pro (1024px - 1366px) */
+@media screen and (min-width: 1024px) and (max-width: 1366px) {
+  .form-block {
+    width: 30.149rem;
+    height: 35.347rem;
+    border-radius: 1.559rem;
+  }
+
+  .profile .image-block {
+    width: 80px;
+    height: 80px;
+  }
+
+  .profile .file-upload-loc {
+    width: 140px;
+    height: 2.2rem;
+    font-size: 0.78rem;
+  }
+
+  #field label {
+    width: 120px;
+    font-size: 0.85rem;
+  }
+
+  #field input {
+    width: 250px;
+    height: 2.2rem;
+    font-size: 0.75rem;
+  }
+
+  #sign-btn {
+    width: 10.448rem;
+    height: 1.923rem;
+    border-radius: 0.416rem;
+    font-size: 1.039rem;
+    margin-top: 1.2rem;
+  }
+
+  #sign_in a {
+    font-size: 0.75rem;
+  }
+}
+
+/* Media Queries - iPhone 16 Pro Max (440px - 956px) */
+
+@media screen and (max-width: 480px) {
+  .form-block {
+    width: 90%;
+    height: auto;
+    padding: 10px;
+    border-radius: 0.959rem;
+  }
+
+  /* --- Upload Image Section Reduced --- */
+  .profile .image-block {
+    width: 48px;
+    height: 48px;
+  }
+  .camera-icon {
+    width: 25px;
+    height: 25px;
+  }
+  .profile .file-upload-loc {
+    width: auto;
+    padding: 2px 6px;
+    font-size: 0.65rem;
+    height: auto;
+    line-height: normal;
+    border-radius: 6px;
+  }
+
+  /* --- Field Row Layout --- */
+  #field {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    margin: 4px 0;
+    gap: 6px;
+  }
+
+  #field label {
+    flex: 1;
+    font-size: 0.7rem;
+    white-space: nowrap;
+  }
+
+  /* --- Input Reduced Height --- */
+  #field input {
+    flex: 2;
+    height: 26px; /* ↓ reduced height */
+    font-size: 0.7rem;
+    padding: 0 8px;
+    border-radius: 5px;
+    width: auto !important;
+  }
+
+  /* --- Error Message Smaller --- */
+  .error {
+    font-size: 0.55rem;
+    margin-top: 2px;
+    width: 100%;
+    text-align: right;
+  }
+
+  /* --- Register Button Reduced --- */
+  #sign-btn {
+    width: 50%;
+    height: 28px;
+    font-size: 0.85rem;
+    margin-top: 12px;
+    border-radius: 6px;
+  }
+
+  #sign_in {
+    font-size: 0.7rem;
+    margin-top: 8px;
+  }
+
+  #sign_in a {
+    font-size: 0.7rem;
+  }
+}
